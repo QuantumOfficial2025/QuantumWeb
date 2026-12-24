@@ -1,0 +1,4 @@
+.omni { max-width: var(--float-width); margin-inline: auto; transition: max-width .2s; }
+.omni.focus { max-width: calc(var(--float-width) * 1.15); }
+.omni .box { border-radius: 99px; border-color: var(--border); padding: 0 8px; }
+.omni .shown { left: 38px; }

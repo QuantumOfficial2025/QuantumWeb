@@ -1,0 +1,2 @@
+ytd-reel-shelf-renderer, ytd-rich-shelf-renderer[is-shorts], ytd-rich-section-renderer:has([is-shorts]), ytd-guide-entry-renderer:has(a[title="Shorts"]), ytd-mini-guide-entry-renderer[aria-label="Shorts"],
+.ytp-ce-element, ytd-watch-flexy #related, ytd-watch-next-secondary-results-renderer { display: none !important; }

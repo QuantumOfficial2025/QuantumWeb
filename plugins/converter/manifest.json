@@ -1,0 +1,10 @@
+{
+  "id": "converter",
+  "name": "Unit Converter",
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "description": "Type cv and a measurement in the address bar, such as \"cv 10 km to mi\" or \"cv 72 f\".",
+  "icon": "📐",
+  "main": "main.js",
+  "permissions": []
+}

@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0", "author": "QuantumWeb", "name": "Aurora Bar", "type": "ui", "icon": "🌌", "description": "A slow band of moving color under the toolbar.",
+  "options": [
+    { "key": "aurora-a", "label": "First color", "type": "color", "default": "#3fe0a8" },
+    { "key": "aurora-b", "label": "Second color", "type": "color", "default": "#4f8cff" },
+    { "key": "aurora-c", "label": "Third color", "type": "color", "default": "#d05cff" },
+    { "key": "aurora-size", "label": "Height", "type": "range", "min": 1, "max": 8, "default": 3, "unit": "px" },
+    { "key": "aurora-time", "label": "One round takes", "type": "range", "min": 3, "max": 40, "default": 14, "unit": "s" }
+  ]
+}

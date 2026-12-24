@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Snippets</title>
+  <style>
+    html, body { margin: 0; background: var(--surface); color: var(--text); font: 13px/1.5 var(--font); }
+    body { padding: 4px 12px 20px; }
+    form { display: flex; gap: 6px; margin-bottom: 12px; }
+    input { flex: 1; min-width: 0; font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 6px 9px; }
+    button { font: inherit; color: inherit; background: var(--raised); border: 1px solid var(--border); border-radius: var(--radius); padding: 5px 12px; cursor: pointer; }
+    .item { display: flex; gap: 4px; align-items: flex-start; margin: 7px 0; }
+    .item button:first-child { flex: 1; min-width: 0; text-align: left; overflow-wrap: anywhere; padding: 8px 10px; }
+    .item button:first-child span { display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; white-space: pre-wrap; }
+    .item button:hover { border-color: var(--accent); }
+    .item button:last-child { background: none; border-color: transparent; color: var(--muted); padding: 5px 7px; }
+    small, p { color: var(--muted); }
+  </style>
+  <script type="module" src="panel.js"></script>
+</head>
+<body><form><input aria-label="New snippet" placeholder="Type or paste something"><button>Add</button></form><div id="list"></div></body>
+</html>

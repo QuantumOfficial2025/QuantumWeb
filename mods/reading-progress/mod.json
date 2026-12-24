@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0", "author": "QuantumWeb", "name": "Reading Progress", "type": "site", "icon": "📏", "description": "A thin line at the top of long pages shows how far you are.",
+  "options": [
+    { "key": "color", "label": "Color", "type": "color", "default": "#f2b84b" },
+    { "key": "height", "label": "Height", "type": "range", "min": 1, "max": 10, "default": 3, "unit": "px" }
+  ]
+}

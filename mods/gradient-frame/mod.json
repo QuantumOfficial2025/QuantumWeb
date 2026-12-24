@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "name": "Gradient Frame",
+  "type": "ui",
+  "icon": "🌅",
+  "description": "Blends two colors across the tab bar and toolbar.",
+  "options": [
+    {
+      "key": "from",
+      "label": "From",
+      "type": "color",
+      "default": "#4b2a6b"
+    },
+    {
+      "key": "to",
+      "label": "To",
+      "type": "color",
+      "default": "#0f4c5c"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "quantumweb",
+  "productName": "QuantumWeb",
+  "version": "1.1.0",
+  "description": "A deeply customizable Chromium browser with plugins, mods and themes.",
+  "main": "src/main/boot.js",
+  "private": true,
+  "license": "MIT",
+  "repository": "QuantumOfficial2025/QuantumWeb",
+  "scripts": {
+    "postinstall": "install-electron",
+    "start": "electron .",
+    "test": "node test/run.js",
+    "package": "node scripts/package.js",
+    "installer": "node scripts/installer.js",
+    "release": "node scripts/release.js"
+  },
+  "devDependencies": {
+    "electron": "45.8.2"
+  }
+}

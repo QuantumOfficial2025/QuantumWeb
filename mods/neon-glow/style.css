@@ -1,0 +1,4 @@
+.tab.active { box-shadow: inset 0 0 0 1px var(--glow), 0 0 var(--glow-size) var(--glow); }
+.tabs { overflow: visible; }
+.omni.focus .box { border-color: var(--glow); box-shadow: 0 0 var(--glow-size) var(--glow); }
+.ib.on { color: var(--glow); filter: drop-shadow(0 0 calc(var(--glow-size) / 3) var(--glow)); }

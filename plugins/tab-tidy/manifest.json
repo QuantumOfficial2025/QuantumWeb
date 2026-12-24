@@ -1,0 +1,13 @@
+{
+  "id": "tab-tidy",
+  "name": "Tab Tidy",
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "description": "Close duplicate tabs, sort tabs by site, and copy all your tabs as a list.",
+  "icon": "🧹",
+  "main": "main.js",
+  "permissions": ["tabs", "clipboard"],
+  "settings": [
+    { "key": "warnAt", "label": "Remind me to tidy up at this many tabs (0 = never)", "type": "number", "default": 0 }
+  ]
+}

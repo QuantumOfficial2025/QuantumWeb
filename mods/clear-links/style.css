@@ -1,0 +1,2 @@
+p a, li a, dd a { text-decoration: underline !important; text-underline-offset: .15em; }
+p a:visited, li a:visited, dd a:visited { color: #8a7ab8 !important; }

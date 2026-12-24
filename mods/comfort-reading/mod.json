@@ -1,0 +1,30 @@
+{
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "name": "Comfort Reading",
+  "type": "site",
+  "icon": "📚",
+  "description": "Larger text with more space between lines, everywhere.",
+  "options": [
+    {
+      "key": "reading-line",
+      "label": "Line spacing",
+      "type": "range",
+      "min": 1.2,
+      "max": 2.2,
+      "step": 0.1,
+      "default": 1.7,
+      "unit": ""
+    },
+    {
+      "key": "reading-size",
+      "label": "Text size",
+      "type": "range",
+      "min": 90,
+      "max": 150,
+      "step": 1,
+      "default": 108,
+      "unit": "%"
+    }
+  ]
+}

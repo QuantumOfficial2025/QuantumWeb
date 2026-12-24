@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "name": "Copy Anything",
+  "type": "site",
+  "icon": "✂️",
+  "runAt": "start",
+  "description": "Lets you select, copy and right-click on sites that turn it off."
+}

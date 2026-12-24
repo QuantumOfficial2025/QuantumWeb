@@ -1,0 +1,16 @@
+{
+  "id": "theme-scheduler",
+  "name": "Theme Scheduler",
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "description": "Switches to one theme in the morning and another in the evening.",
+  "icon": "🌗",
+  "main": "main.js",
+  "permissions": ["theme"],
+  "settings": [
+    { "key": "day", "label": "Day theme", "type": "text", "default": "Daylight" },
+    { "key": "night", "label": "Night theme", "type": "text", "default": "Quantum" },
+    { "key": "from", "label": "Day starts", "type": "range", "min": 4, "max": 12, "default": 7, "unit": ":00" },
+    { "key": "to", "label": "Night starts", "type": "range", "min": 14, "max": 23, "default": 19, "unit": ":00" }
+  ]
+}

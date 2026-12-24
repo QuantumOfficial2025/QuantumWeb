@@ -1,0 +1,4 @@
+{
+  "version": "1.0.0", "author": "QuantumWeb", "name": "Grayscale", "type": "site", "icon": "🩶", "description": "Takes the color out of every page. Makes endless feeds less tempting.",
+  "options": [ { "key": "gray-amount", "label": "Amount", "type": "range", "min": 10, "max": 100, "step": 5, "default": 100, "unit": "%" } ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "password-maker",
+  "name": "Password Maker",
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "description": "Makes strong random passwords or easy-to-type word passwords in the sidebar. Nothing is stored.",
+  "icon": "🎲",
+  "main": "main.js",
+  "permissions": ["clipboard"]
+}

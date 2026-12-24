@@ -1,0 +1,11 @@
+{
+  "id": "dev-toolkit",
+  "name": "Dev Toolkit",
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "description": "Outline every element, edit page text in place, and convert text from the address bar. Type \"dev\" and a space to start.",
+  "icon": "🛠️",
+  "main": "main.js",
+  "permissions": ["tabs", "pages"],
+  "hosts": ["*://*/*"]
+}

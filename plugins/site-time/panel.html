@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Time on sites</title>
+  <style>
+    html, body { margin: 0; background: var(--surface); color: var(--text); font: 13px/1.55 var(--font); }
+    body { padding: 4px 16px 20px; }
+    select { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 5px 8px; }
+    #total { font-size: 26px; font-weight: 600; margin: 14px 0; font-variant-numeric: tabular-nums; }
+    .row { margin: 11px 0; }
+    .row div { display: flex; justify-content: space-between; gap: 10px; }
+    .row span:last-child { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .row i { display: block; height: 5px; border-radius: 3px; background: var(--accent); margin-top: 3px; min-width: 3px; }
+    p { color: var(--muted); }
+  </style>
+  <script type="module" src="panel.js"></script>
+</head>
+<body><select aria-label="Period"><option value="1">Today</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option></select><div id="total"></div><div id="list"></div></body>
+</html>

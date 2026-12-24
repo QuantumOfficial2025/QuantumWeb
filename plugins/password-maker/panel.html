@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Password maker</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 6px 16px 20px; background: var(--surface); color: var(--text); font: 13px/1.55 var(--font); }
+    #out { font: 17px/1.5 "Cascadia Code", Consolas, monospace; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px; min-height: 74px; overflow-wrap: anywhere; user-select: all; }
+    #note { color: var(--muted); margin: 6px 0 12px; }
+    label { display: flex; align-items: center; gap: 9px; padding: 5px 0; }
+    input[type=range] { flex: 1; min-width: 0; accent-color: var(--accent); }
+    input[type=checkbox], input[type=radio] { accent-color: var(--accent); margin: 0; }
+    output { min-width: 24px; text-align: right; font-variant-numeric: tabular-nums; }
+    fieldset { border: 0; margin: 0; padding: 0; }
+    .line { display: flex; gap: 8px; margin: 4px 0 14px; }
+    button { font: inherit; color: inherit; background: var(--raised); border: 1px solid var(--border); border-radius: var(--radius); padding: 6px 14px; flex: 1; cursor: pointer; }
+    button:hover { border-color: var(--muted); }
+    button.main { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+    [hidden] { display: none !important; }
+  </style>
+  <script type="module" src="panel.js"></script>
+</head>
+<body>
+  <div id="out" aria-live="polite"></div>
+  <p id="note"></p>
+  <div class="line"><button id="copy" class="main">Copy</button><button id="again">Another one</button></div>
+  <fieldset>
+    <label><input type="radio" name="kind" value="random" checked> Random characters</label>
+    <label><input type="radio" name="kind" value="words"> Words, easier to type</label>
+  </fieldset>
+  <label>Length <input id="size" type="range" min="8" max="48" value="20"><output id="count"></output></label>
+  <div id="sets">
+    <label><input type="checkbox" id="upper" checked> Capital letters</label>
+    <label><input type="checkbox" id="digits" checked> Digits</label>
+    <label><input type="checkbox" id="symbols" checked> Symbols</label>
+    <label><input type="checkbox" id="clear" checked> Leave out look-alikes (l, 1, O, 0)</label>
+  </div>
+</body>
+</html>

@@ -1,0 +1,1 @@
+html::after { content: ""; position: fixed; inset: 0; z-index: 2147483647; pointer-events: none; background: var(--warm-color); opacity: var(--warm-strength); mix-blend-mode: multiply; }

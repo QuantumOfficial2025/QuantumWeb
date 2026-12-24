@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "name": "Wide Active Tab",
+  "type": "ui",
+  "icon": "↔️",
+  "description": "The tab you are on gets extra room, so you can read its title.",
+  "options": [
+    {
+      "key": "active-width",
+      "label": "Width",
+      "type": "range",
+      "min": 160,
+      "max": 420,
+      "step": 1,
+      "default": 280,
+      "unit": "px"
+    }
+  ]
+}

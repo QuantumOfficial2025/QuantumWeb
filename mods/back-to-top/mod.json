@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "name": "Back to Top",
+  "type": "site",
+  "icon": "⬆️",
+  "description": "A small button that takes you to the top of long pages."
+}

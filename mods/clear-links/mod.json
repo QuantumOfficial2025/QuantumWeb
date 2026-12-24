@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "name": "Clear Links",
+  "type": "site",
+  "icon": "🔗",
+  "description": "Underlines links in text and dims the ones you have visited."
+}

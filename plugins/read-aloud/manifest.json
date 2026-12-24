@@ -1,0 +1,15 @@
+{
+  "id": "read-aloud",
+  "name": "Read Aloud",
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "description": "Reads the article or your selection out loud, using the voices installed in Windows.",
+  "icon": "🗣️",
+  "main": "main.js",
+  "permissions": ["tabs", "pages"],
+  "hosts": ["<all_urls>"],
+  "settings": [
+    { "key": "rate", "label": "Speed", "type": "range", "min": 0.5, "max": 2.5, "step": 0.1, "default": 1, "unit": "x" },
+    { "key": "voice", "label": "Voice (part of its name, or empty)", "type": "text", "default": "" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "auto-refresh",
+  "name": "Auto Refresh",
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "description": "Reloads a tab again and again: for scores, tickets, dashboards and auctions. Click the button to start and stop.",
+  "icon": "🔁",
+  "main": "main.js",
+  "permissions": ["tabs"],
+  "settings": [
+    { "key": "seconds", "label": "Reload every", "type": "range", "min": 5, "max": 600, "step": 5, "default": 30, "unit": " s" }
+  ]
+}

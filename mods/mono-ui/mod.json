@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "name": "Monospace",
+  "type": "ui",
+  "icon": "⌨️",
+  "description": "Code-editor lettering for tabs, menus and the address bar."
+}

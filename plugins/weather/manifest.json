@@ -1,0 +1,15 @@
+{
+  "id": "weather",
+  "name": "Weather",
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "description": "Today's weather and the next days, on the new tab page. Forecasts come from open-meteo.com, which receives the city you enter here.",
+  "icon": "⛅",
+  "main": "main.js",
+  "permissions": ["network"],
+  "network": ["https://geocoding-api.open-meteo.com", "https://api.open-meteo.com"],
+  "settings": [
+    { "key": "city", "label": "City", "type": "text", "default": "" },
+    { "key": "units", "label": "Units", "type": "select", "options": [["celsius", "Celsius"], ["fahrenheit", "Fahrenheit"]], "default": "celsius" }
+  ]
+}

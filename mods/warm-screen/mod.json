@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "name": "Warm Screen",
+  "type": "site",
+  "icon": "🕯️",
+  "description": "Lays a warm tint over pages for late-night browsing.",
+  "options": [
+    {
+      "key": "warm-color",
+      "label": "Tint",
+      "type": "color",
+      "default": "#ff9d3c"
+    },
+    {
+      "key": "warm-strength",
+      "label": "Strength",
+      "type": "range",
+      "min": 5,
+      "max": 50,
+      "step": 1,
+      "default": 18,
+      "unit": "%"
+    }
+  ]
+}

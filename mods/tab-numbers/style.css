@@ -1,0 +1,4 @@
+.tabs { counter-reset: tab; }
+.tab { counter-increment: tab; }
+.tab .title::before { content: counter(tab); margin-right: 6px; color: var(--accent); font-weight: 600; font-variant-numeric: tabular-nums; }
+[data-tabstyle=pill] .tab.active .title::before { color: inherit; }

@@ -1,0 +1,10 @@
+{
+  "id": "page-notes",
+  "name": "Page Notes",
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "description": "A sidebar notepad that remembers a separate note for every site.",
+  "icon": "📝",
+  "main": "main.js",
+  "permissions": ["tabs"]
+}

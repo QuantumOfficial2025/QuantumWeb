@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Page palette</title>
+  <style>
+    html, body { margin: 0; background: var(--surface); color: var(--text); font: 13px/1.55 var(--font); }
+    body { padding: 4px 16px 20px; }
+    h3 { font-size: 13px; font-weight: 600; margin: 18px 0 8px; }
+    p { color: var(--muted); margin: 0; }
+    #colors { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 8px; }
+    #colors button { border: 1px solid var(--border); border-radius: var(--radius); background: none; color: inherit; font: 11px Consolas, monospace; padding: 0 0 5px; overflow: hidden; cursor: pointer; }
+    #colors button:hover { border-color: var(--accent); }
+    #colors i { display: block; height: 44px; margin-bottom: 5px; }
+    #fonts div { padding: 5px 0; font-size: 16px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  </style>
+  <script type="module" src="panel.js"></script>
+</head>
+<body><p id="site"></p><h3>Colors</h3><div id="colors"></div><h3>Fonts</h3><div id="fonts"></div></body>
+</html>

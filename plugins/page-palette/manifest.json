@@ -1,0 +1,11 @@
+{
+  "id": "page-palette",
+  "name": "Page Palette",
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "description": "Shows the colors and fonts a website uses. Click a color to copy it.",
+  "icon": "🎨",
+  "main": "main.js",
+  "permissions": ["tabs", "pages", "clipboard"],
+  "hosts": ["<all_urls>"]
+}

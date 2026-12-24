@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "name": "Quiet Toolbar",
+  "type": "ui",
+  "icon": "🤫",
+  "description": "Toolbar buttons fade back until you move the pointer over the toolbar.",
+  "options": [
+    {
+      "key": "quiet",
+      "label": "Faded opacity",
+      "type": "range",
+      "min": 0,
+      "max": 80,
+      "step": 5,
+      "default": 25,
+      "unit": "%"
+    }
+  ]
+}

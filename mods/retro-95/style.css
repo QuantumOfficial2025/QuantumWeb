@@ -1,0 +1,15 @@
+:root { --bg: #c0c0c0; --surface: #c0c0c0; --raised: #c0c0c0; --text: #000000; --muted: #3a3a3a; --border: #808080; --accent: #000080; --on-accent: #ffffff; --radius: 0px; --font: Tahoma, "MS Sans Serif", sans-serif; }
+.ib, .btn, .controls button, .tab, .wsbtn { border-radius: 0; box-shadow: inset -1px -1px #404040, inset 1px 1px #fff, inset -2px -2px #808080; }
+.ib:active, .btn:active, .controls button:active, .tab.active { box-shadow: inset 1px 1px #404040, inset -1px -1px #fff, inset 2px 2px #808080; }
+.tabstrip, .titlebar { background: linear-gradient(90deg, #000080, #1084d0); }
+.tab, .tab:hover, .wsbtn, .tabstrip .ib, .controls button { background: #c0c0c0; color: #000; }
+.wsbtn b { color: #000; }
+.tab.active { background: #dcdcdc; font-weight: 700; }
+.controls { align-items: center; gap: 2px; padding-right: 4px; }
+.controls button { width: 22px; height: 20px; min-height: 0; }
+.controls button.x:hover { background: #c0c0c0; color: #000; }
+.ib.on { color: #000080; }
+.omni .box { background: #fff; box-shadow: inset 1px 1px #404040, inset -1px -1px #fff, inset 2px 2px #808080; }
+.pop, .tabcard { box-shadow: inset -1px -1px #404040, inset 1px 1px #fff, 2px 2px 0 #0006; border: 0; }
+.pop .row:hover, .pop .row.sel, .row:hover { background: #000080; color: #fff; }
+.pop .row:hover *, .pop .row.sel *, .row:hover .icon { color: #fff; }

@@ -1,0 +1,4 @@
+{
+  "version": "1.0.0", "author": "QuantumWeb", "name": "Dim When Away", "type": "ui", "icon": "🌘", "description": "The bars fade while you work in another window.",
+  "options": [ { "key": "away-dim", "label": "Brightness", "type": "range", "min": 40, "max": 95, "default": 70, "unit": "%" } ]
+}

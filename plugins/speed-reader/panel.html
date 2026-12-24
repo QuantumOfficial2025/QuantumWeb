@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Speed reader</title>
+  <style>
+    html, body { margin: 0; background: var(--surface); color: var(--text); font: 13px/1.55 var(--font); }
+    body { padding: 4px 16px 20px; }
+    #word { height: 130px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; font: 30px/1 Georgia, serif; border-block: 1px solid var(--border); margin: 10px 0 14px; overflow: hidden; white-space: pre; }
+    #word span:first-child { text-align: right; }
+    #word b { font-weight: inherit; color: var(--accent); }
+    input { width: 100%; accent-color: var(--accent); }
+    .line { display: flex; gap: 8px; margin-bottom: 14px; }
+    button { font: inherit; color: inherit; background: var(--raised); border: 1px solid var(--border); border-radius: var(--radius); padding: 6px 14px; cursor: pointer; }
+    #play { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+    p { color: var(--muted); margin: 10px 0 0; }
+  </style>
+  <script type="module" src="panel.js"></script>
+</head>
+<body>
+  <div id="word"><span></span><b></b><span></span></div>
+  <div class="line"><button id="play">Start</button><button id="back">Back 20 words</button></div>
+  <label><span id="label"></span><input id="speed" type="range" min="120" max="900" step="20"></label>
+  <input id="place" type="range" min="0" value="0" aria-label="Place in the text">
+  <p id="info"></p>
+</body>
+</html>

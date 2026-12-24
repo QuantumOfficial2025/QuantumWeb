@@ -1,0 +1,3 @@
+.toolbar > .ib, .toolbar .plugin-buttons > .ib { opacity: var(--quiet); transition: opacity .18s; }
+.toolbar:hover > .ib, .toolbar:hover .plugin-buttons > .ib, .toolbar .ib:focus-visible { opacity: 1; }
+.toolbar:hover > .ib:disabled { opacity: .32; }

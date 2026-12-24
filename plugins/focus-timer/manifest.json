@@ -1,0 +1,15 @@
+{
+  "id": "focus-timer",
+  "name": "Focus Timer",
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "description": "A work and break timer in the toolbar. Can turn distracting sites away while you work.",
+  "icon": "⏳",
+  "main": "main.js",
+  "permissions": ["tabs", "notifications"],
+  "settings": [
+    { "key": "work", "label": "Work", "type": "range", "min": 5, "max": 90, "step": 5, "default": 25, "unit": " min" },
+    { "key": "rest", "label": "Break", "type": "range", "min": 1, "max": 30, "default": 5, "unit": " min" },
+    { "key": "sites", "label": "Sites to keep closed while working (one per line)", "type": "list", "default": "" }
+  ]
+}

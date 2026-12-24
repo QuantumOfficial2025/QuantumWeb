@@ -1,0 +1,4 @@
+{
+  "version": "1.0.0", "author": "QuantumWeb", "name": "Floating Address Bar", "type": "ui", "icon": "💊", "description": "The address bar becomes a centered pill.",
+  "options": [ { "key": "float-width", "label": "Widest", "type": "range", "min": 300, "max": 1000, "step": 20, "default": 600, "unit": "px" } ]
+}

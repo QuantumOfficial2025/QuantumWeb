@@ -1,0 +1,7 @@
+#top { background: linear-gradient(100deg, var(--from), var(--to)); }
+#top .toolbar, #top .bookbar { background: rgb(0 0 0 / .2); }
+#top .tab.active { background: rgb(255 255 255 / .17); }
+#top, #top .tab, #top .ib { color: #fff; }
+#top .omni .box { background: rgb(0 0 0 / .32); }
+#top .omni .shown, #top .omni .mini { color: rgb(255 255 255 / .72); }
+#top .omni .shown b { color: #fff; }

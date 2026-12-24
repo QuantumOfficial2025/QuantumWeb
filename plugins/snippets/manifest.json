@@ -1,0 +1,10 @@
+{
+  "id": "snippets",
+  "name": "Snippets",
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "description": "Keep bits of text, links and quotes in the sidebar. Click one to copy it.",
+  "icon": "📌",
+  "main": "main.js",
+  "permissions": ["clipboard"]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "reading-time",
+  "name": "Reading Time",
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "description": "Shows how many minutes an article takes to read. Click for word count and headings.",
+  "icon": "📖",
+  "main": "main.js",
+  "permissions": ["tabs", "pages"],
+  "hosts": ["*://*/*"],
+  "settings": [
+    { "key": "speed", "label": "Reading speed", "type": "range", "min": 120, "max": 500, "step": 10, "default": 230, "unit": " words/min" }
+  ]
+}

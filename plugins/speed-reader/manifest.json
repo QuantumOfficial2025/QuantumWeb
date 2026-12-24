@@ -1,0 +1,11 @@
+{
+  "id": "speed-reader",
+  "name": "Speed Reader",
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "description": "Shows an article one word at a time in the sidebar, as fast as you like.",
+  "icon": "⚡",
+  "main": "main.js",
+  "permissions": ["tabs", "pages"],
+  "hosts": ["<all_urls>"]
+}

@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0", "author": "QuantumWeb", "name": "Snowfall", "type": "site", "icon": "❄️", "description": "Gentle snow in front of every page. You can still click through it.",
+  "options": [
+    { "key": "amount", "label": "Flakes", "type": "range", "min": 10, "max": 200, "step": 10, "default": 60 },
+    { "key": "color", "label": "Color", "type": "color", "default": "#a9cdf0" }
+  ]
+}

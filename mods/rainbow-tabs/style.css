@@ -1,0 +1,9 @@
+.tab::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: var(--stripe); background: var(--stripe-color); }
+.tab:nth-child(8n+1) { --stripe-color: #ff5c5c; }
+.tab:nth-child(8n+2) { --stripe-color: #ff9d42; }
+.tab:nth-child(8n+3) { --stripe-color: #ffd84d; }
+.tab:nth-child(8n+4) { --stripe-color: #6bd66b; }
+.tab:nth-child(8n+5) { --stripe-color: #45c8dc; }
+.tab:nth-child(8n+6) { --stripe-color: #6a8dff; }
+.tab:nth-child(8n+7) { --stripe-color: #c07bff; }
+.tab:nth-child(8n+8) { --stripe-color: #ff74bd; }

@@ -1,0 +1,12 @@
+{
+  "id": "habits",
+  "name": "Habits",
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "description": "Tick off daily habits on the new tab page and keep your streaks going.",
+  "icon": "🌱",
+  "main": "main.js",
+  "settings": [
+    { "key": "habits", "label": "Habits, one per line", "type": "list", "default": "Drink water\nRead\nMove" }
+  ]
+}

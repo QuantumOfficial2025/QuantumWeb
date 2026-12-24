@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "name": "YouTube Focus",
+  "type": "site",
+  "icon": "📺",
+  "matches": [
+    "*://*.youtube.com/*"
+  ],
+  "description": "Hides Shorts, end-screen cards and suggested videos."
+}

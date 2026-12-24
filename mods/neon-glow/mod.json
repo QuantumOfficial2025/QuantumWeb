@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "name": "Neon Glow",
+  "type": "ui",
+  "icon": "💡",
+  "description": "The active tab and address bar glow.",
+  "options": [
+    {
+      "key": "glow",
+      "label": "Color",
+      "type": "color",
+      "default": "#3fe0e8"
+    },
+    {
+      "key": "glow-size",
+      "label": "Strength",
+      "type": "range",
+      "min": 2,
+      "max": 24,
+      "step": 1,
+      "default": 10,
+      "unit": "px"
+    }
+  ]
+}

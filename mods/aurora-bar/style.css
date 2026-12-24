@@ -1,0 +1,4 @@
+.toolbar { position: relative; }
+.toolbar::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: var(--aurora-size); background: linear-gradient(90deg, var(--aurora-a), var(--aurora-b), var(--aurora-c), var(--aurora-a)) 0 0 / 200% 100%; animation: aurora var(--aurora-time) linear infinite; pointer-events: none; }
+@keyframes aurora { to { background-position: -200% 0; } }
+.still .toolbar::after { animation: none !important; }

@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0", "author": "QuantumWeb", "name": "Readable Font", "type": "site", "icon": "🔤", "description": "One easy-to-read font on every site, with a little more room between letters.",
+  "options": [
+    { "key": "readable-font", "label": "Font", "type": "select", "default": "Verdana", "options": ["Verdana", "Georgia", "Segoe UI", "Calibri", "Trebuchet MS", "Comic Sans MS", "Consolas"] },
+    { "key": "readable-space", "label": "Letter spacing", "type": "range", "min": 0, "max": 3, "step": 0.1, "default": 0.3, "unit": "px" }
+  ]
+}

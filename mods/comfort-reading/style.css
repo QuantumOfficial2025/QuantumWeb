@@ -1,0 +1,2 @@
+p, li, blockquote, dd { line-height: var(--reading-line) !important; }
+article p, main p, article li, main li { font-size: var(--reading-size); }

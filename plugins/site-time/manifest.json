@@ -1,0 +1,13 @@
+{
+  "id": "site-time",
+  "name": "Site Time",
+  "version": "1.0.0",
+  "author": "QuantumWeb",
+  "description": "Shows how long you spend on each site. It only counts while the window is in front, and the numbers stay on this computer.",
+  "icon": "📊",
+  "main": "main.js",
+  "permissions": ["tabs"],
+  "settings": [
+    { "key": "limit", "label": "Remind me after this many minutes on one site in a day (0 = never)", "type": "number", "default": 0 }
+  ]
+}

@@ -1,0 +1,2 @@
+#top, #bottom, #left, #right { transition: filter .25s; }
+#app.away #top, #app.away #bottom, #app.away #left, #app.away #right { filter: brightness(var(--away-dim)) saturate(.5); }

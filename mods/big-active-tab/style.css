@@ -1,0 +1,1 @@
+.tabstrip .tab.active:not(.pinned) { flex: 0 0 auto; width: var(--active-width); max-width: var(--active-width); }
